@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 ### 🤖 Technical Solution Package for [Good First Issue] 🎋 Add new Trivia Question 99 - Beginner-Friendly Open-source Contribution
 
 ```python
